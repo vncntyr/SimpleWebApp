@@ -1,4 +1,5 @@
 model\Security.class
 com\mycompany\simplewebapp\resources\JavaEE8Resource.class
+model\Users.class
 com\mycompany\simplewebapp\JAXRSConfiguration.class
 servlet\LoginServlet.class

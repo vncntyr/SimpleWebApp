@@ -1,7 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Servlet.java to edit this template
- */
+
 package servlet;
 
 import java.io.IOException;
@@ -19,7 +16,7 @@ import java.sql.Statement;
 import java.sql.PreparedStatement;
 import javax.servlet.ServletContext;
 
-import static model.Security.*;
+import model.Security;
 /**
  *
  * @author Alfred Fernandez
@@ -52,7 +49,7 @@ public class LoginServlet extends HttpServlet {
         String dbPass = context.getInitParameter("dbPass");
         
         String loginUser = request.getParameter("username");
-        String loginPassword = encrypt((String) request.getParameter("password"));
+        String loginPassword = Security.encrypt((String) request.getParameter("password"));
         
         String connStr = "jdbc:mysql://localhost:" + port + "/" + dbName + "?user=" + dbUser + "&password=" + dbPass + "&useSSL=false&allowPublicKeyRetrieval=true";
         try(Connection conn = DriverManager.getConnection(connStr)){
