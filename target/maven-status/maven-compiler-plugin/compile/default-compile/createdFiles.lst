@@ -1,0 +1,4 @@
+model\Security.class
+com\mycompany\simplewebapp\resources\JavaEE8Resource.class
+com\mycompany\simplewebapp\JAXRSConfiguration.class
+servlet\LoginServlet.class
